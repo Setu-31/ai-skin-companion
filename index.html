@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI Skin Companion - simple educational skincare guidance.">
+  <title>AI Skin Companion</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" href="#">Skin<span>Companion</span></a>
+  <span class="tagline">Your skincare journey starts here</span>
+</header>
+
+<main>
+  <section class="hero">
+    <span class="eyebrow">PERSONAL SKINCARE EDUCATION</span>
+    <h1>Understand your skin.<br><span>Care for it better.</span></h1>
+    <p>Discover a simple skincare routine based on your skin type and concerns.</p>
+    <a href="#questionnaire" class="hero-button">Explore your routine →</a>
+  </section>
+
+  <section class="container" id="questionnaire">
+    <div class="section-heading">
+      <span class="eyebrow">SKINCARE QUESTIONNAIRE</span>
+      <h2>Let's understand your skin</h2>
+      <p>Answer these questions to receive general skincare suggestions.</p>
+    </div>
+
+    <form id="skinForm">
+
+      <div class="question">
+        <h3>1. What is your skin type?</h3>
+        <label><input type="radio" name="skinType" value="Oily" required> Oily</label>
+        <label><input type="radio" name="skinType" value="Dry"> Dry</label>
+        <label><input type="radio" name="skinType" value="Combination"> Combination</label>
+        <label><input type="radio" name="skinType" value="Sensitive"> Sensitive</label>
+        <label><input type="radio" name="skinType" value="Normal"> Normal</label>
+        <label><input type="radio" name="skinType" value="Unsure"> Not sure</label>
+      </div>
+
+      <div class="question">
+        <h3>2. What is your main skin concern?</h3>
+        <label><input type="radio" name="concern" value="Acne and breakouts" required> Acne and breakouts</label>
+        <label><input type="radio" name="concern" value="Dryness"> Dryness</label>
+        <label><input type="radio" name="concern" value="Dark spots"> Dark spots</label>
+        <label><input type="radio" name="concern" value="Uneven skin tone"> Uneven skin tone</label>
+        <label><input type="radio" name="concern" value="Basic skincare"> Basic skincare</label>
+      </div>
+
+      <div class="question">
+        <h3>3. What routine do you prefer?</h3>
+        <label><input type="radio" name="routine" value="Simple" required> Simple routine</label>
+        <label><input type="radio" name="routine" value="Extended"> Extended routine</label>
+      </div>
+
+      <button type="submit" class="primary-button">Generate my skincare routine</button>
+    </form>
+  </section>
+
+  <section id="results" class="results" hidden>
+    <span class="eyebrow">YOUR PERSONAL STARTING POINT</span>
+    <h2>Your skincare routine</h2>
+    <p id="summary"></p>
+
+    <div class="routine-grid">
+      <div class="routine-card">
+        <h3>☀️ Morning routine</h3>
+        <ol id="morning"></ol>
+      </div>
+      <div class="routine-card">
+        <h3>🌙 Evening routine</h3>
+        <ol id="evening"></ol>
+      </div>
+    </div>
+
+    <button id="restart" class="secondary-button">Start again</button>
+
+    <p class="disclaimer">
+      This website provides general educational information, not medical
+      diagnosis or treatment. Consult a qualified dermatologist for
+      persistent, painful or worsening skin problems.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 AI Skin Companion | An independent educational project</p>
+  <p>Learn about skincare. Make informed choices.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
